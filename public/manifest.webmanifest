@@ -2,7 +2,7 @@
   "name": "Aventura Lectora de Gabo",
   "short_name": "Aventura Gabo",
   "description": "Aprende a leer jugando en 4 mundos mágicos con voz en español.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#FFFDF5",
@@ -10,7 +10,7 @@
   "lang": "es",
   "icons": [
     {
-      "src": "/icons/icon.svg",
+      "src": "./icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

@@ -1,5 +1,5 @@
-const CACHE_NAME = 'aventura-lectora-v1';
-const ASSETS_TO_CACHE = ['/', '/index.html', '/manifest.webmanifest', '/icons/icon.svg'];
+const CACHE_NAME = 'aventura-lectora-v2';
+const ASSETS_TO_CACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
